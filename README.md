@@ -5,7 +5,7 @@ Este repositorio cumple dos funciones en el ecosistema de microservicios Fintech
 1. Guarda los archivos de configuración (`.yml`) que consumen los servicios.
 2. Contiene el código del Config Server (carpeta `config-server`).
 
-Los servicios (`customer-service`, `product-service`, `eureka-server`) están en el repo: https://github.com/Lu20-08/TabajoFInalUTM-Microservicios
+Los servicios (`customer-service`, `product-service`, `eureka-server`) están en el repo: https://github.com/Lu20-08/TrabajoFinalUTN-Microservicios.git
 
 ## Archivos de configuración
 
